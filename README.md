@@ -1,5 +1,4 @@
-# 🧠 Data Analytics AI Agent
-
+# 🧠 InsightAI
 > An AI-powered data analytics assistant that automates the entire data lifecycle — from ingestion to transformation, querying, visualization, and reporting.
 
 Built with Python, FastAPI, Streamlit, and PostgreSQL, this agent serves as an end-to-end intelligent companion for data analysts, enabling seamless data management through automation and natural-language interaction.
@@ -113,17 +112,6 @@ Data-Analytics-AI-Agent/
 - 🧾 Role-Based Access Control (RBAC) for governed environments.
 - ⏱ Automated Scheduling & Reporting Pipelines.
 - 🗃 Integration with BigQuery or Hive for big-data scalability.
-
----
-
-## 👨‍💻 Author
-
-**David Singh**  
-📍 Passionate Data Analyst | Focused on Big Data Analytics, AI Agents, and Workflow Automation
-
-- LinkedIn: [Visit here](https://www.linkedin.com/in/david-singh-96830324a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-- GitHub: [See Projects here](https://github.com/D-S007)
-- Email: singhdavid036@gmail.com
 
 ---
 
